@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Richard Lian</title>
+  <meta name="author" content="Richard Lian">
+  <meta name="description" content="Richard Lian's homepage">
+  <style>
+    @font-face { font-family: 'Lato'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/lato-latin-400-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'Lato'; font-style: italic; font-weight: 400; font-display: swap; src: url('fonts/lato-latin-400-italic.woff2') format('woff2'); }
+    @font-face { font-family: 'Lato'; font-style: normal; font-weight: 700; font-display: swap; src: url('fonts/lato-latin-700-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'Lato'; font-style: italic; font-weight: 700; font-display: swap; src: url('fonts/lato-latin-700-italic.woff2') format('woff2'); }
+    body {
+      margin: 0;
+      background: #ffffff;
+      color: #1a1a1a;
+      font-family: 'Lato', Verdana, Helvetica, sans-serif;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    a { color: #1772d0; text-decoration: none; }
+    a:hover, a:focus { color: #f09228; }
+    .page { max-width: 800px; margin: 0 auto; padding: 24px 16px 40px; }
+    .intro { display: flex; gap: 24px; align-items: center; }
+    .intro-text { flex: 1 1 auto; }
+    .name { text-align: center; font-size: 32px; margin: 0 0 12px; font-weight: 400; }
+    .links { text-align: center; margin-top: 12px; }
+    .photo { flex: 0 0 34%; max-width: 240px; }
+    .photo img { width: 100%; border-radius: 50%; display: block; }
+    h2 { font-size: 22px; font-weight: 400; margin: 32px 0 8px; }
+    .project { display: flex; gap: 20px; padding: 16px 0; align-items: center; }
+    .project.highlight { background: #ffffd0; padding: 16px 12px; margin: 0 -12px; }
+    .thumb { flex: 0 0 160px; }
+    .thumb img, .thumb video { width: 160px; display: block; border-radius: 4px; }
+    .thumb.swap { position: relative; }
+    .thumb.swap .alt { position: absolute; top: 0; left: 0; height: 100%; object-fit: contain; background: #000; opacity: 0; transition: opacity 0.2s; }
+    .thumb.swap:hover .alt { opacity: 1; }
+    .papertitle { font-weight: 700; font-size: 15px; }
+    .project p { margin: 6px 0 0; }
+    .readings { margin: 0; padding-left: 20px; }
+    .readings li { margin: 4px 0; }
+    .source { color: #666; }
+    .footer { text-align: right; font-size: 12px; margin-top: 32px; color: #666; }
+    @media (max-width: 600px) {
+      .intro { flex-direction: column-reverse; }
+      .photo { max-width: 180px; }
+      .project { flex-direction: column; align-items: flex-start; }
+      .thumb img, .thumb video { width: 100%; max-width: 320px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <div class="intro">
+      <div class="intro-text">
+        <p class="name">Richard Lian</p>
+        <p>
+          I am an undergraduate student studying Electrical Engineering and Physics at <a href="https://www.mit.edu/">MIT</a>.
+          I'm currently doing robotics research in the <a href="https://rexlab.ri.cmu.edu/">Robotic Exploration Lab</a>,
+          where I am advised by <a href="https://johnzhang3.github.io/">John Zhang</a> and
+          Prof. <a href="https://aeroastro.mit.edu/?p=24555">Zachary Manchester</a>.
+          My current research focuses on deploying tiny visuomotor policies on resource-constrained robots to perform agile loco-manipulation tasks.
+          I'm currently exploring online sysID during sim2real policy rollouts and custom integrated circuits to improve tactile sensing and proprioception for manipulation.
+        </p>
+        <p>
+          Previously, I interned at <a href="https://www.spacex.com/">SpaceX</a> in Starbase, Texas, where I owned the design, build, and deployment of an autonomous laser welding robot for Starship,
+          researched terrain-aware low-altitude path planning at <a href="https://www.lockheedmartin.com/">Lockheed Martin</a>,
+          and built decentralized drone swarms with low-cost 2D LiDAR for disaster relief mapping.
+        </p>
+        <p class="links">
+          <a href="mailto:rlian@mit.edu">Email</a> &nbsp;/&nbsp;
+          <a href="https://scholar.google.com/citations?user=D8DrjQ0AAAAJ&hl=en">Scholar</a> &nbsp;/&nbsp;
+          <a href="https://github.com/r-lian">GitHub</a> &nbsp;/&nbsp;
+          <a href="#">X</a> &nbsp;/&nbsp;
+          <a href="https://www.linkedin.com/in/lianr">LinkedIn</a>
+        </p>
+      </div>
+      <div class="photo">
+        <img src="images/profile.jpg" alt="Photo of Richard Lian">
+      </div>
+    </div>
+
+    <h2>Selected Research</h2>
+    <p>
+      I'm currently interested in hardware/sim co-design for contact-rich and dexterous manipulation, online sysID, long-context adaptation,
+      and learning about the priors in our brain that make us (humans) great at fine-grained manipulation.
+    </p>
+
+    <div class="project highlight">
+      <div class="thumb">
+        <video src="images/tinyvp.mp4" poster="images/tinyvp_poster.jpg" autoplay muted loop playsinline></video>
+      </div>
+      <div>
+        <span class="papertitle">TinyVP-Net: Can We Train Visuomotor Policies for Resource-Constrained Microcontrollers?</span><br>
+        John Z. Zhang*, <strong>Richard Lian*</strong>, Khai Nguyen*, Brian Plancher, Ryan Hardesty-Lewis, Pulkit Agrawal, Zachary Manchester<br>
+        <em>In submission</em>, 2026<br>
+        project page (coming soon) / paper (coming soon) / code (coming soon)
+        <p>Pixel-to-action policies that run entirely on a 168 MHz microcontroller with 192 KB of RAM, transferring zero-shot from simulation to a G1 humanoid, a Go2 quadruped and a Crazyflie.</p>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="thumb"><img src="images/jengabot.png" alt="Two KUKA iiwa arms picking and placing bricks in simulation"></div>
+      <div>
+        <span class="papertitle">JengaBot: Dual-Arm Brick Stacking with Collision-Free Planning</span><br>
+        <strong>Richard Lian*</strong>, Arnav Adhikari*<br>
+        <em>MIT 6.4210 Robotic Manipulation, Final Project</em>, 2026<br>
+        paper (coming soon)
+        <p>Two KUKA arms build a brick tower at the same time in a shared workspace, using RRT* paths checked against a time-indexed reservation map of the other arm's motion, differential IK for precise placement, and ICP to correct stack drift. 1.65x faster than a sequential baseline with a 7 mm median placement error.</p>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="thumb"><img src="images/ethos_sku.png" alt="Best EDP per MAC count for shipped Ethos-U55 SKUs versus a lifted design space"></div>
+      <div>
+        <span class="papertitle">Beyond the SKU: Hardware Allocation for Budget-Constrained Robotics Workloads on Ethos-U55-Class Accelerators</span><br>
+        <strong>Richard Lian*</strong>, Hector Astrom*<br>
+        <em>MIT 6.5930 Hardware Architecture for Deep Learning, Final Project</em>, 2026<br>
+        paper (coming soon)
+        <p>A design-space sweep of an edge NPU running YOLO-World with a robot action decoder, under area and power budgets. Memory bandwidth, not MAC width, drives energy-delay product, and power binds harder than area.</p>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="thumb"><video src="https://a37research.github.io/mindstores/static/videos/pig.mp4" poster="images/mindstores.png" autoplay muted loop playsinline></video></div>
+      <div>
+        <a href="https://arxiv.org/abs/2501.19318"><span class="papertitle">MINDSTORES: Memory-Informed Neural Decision Synthesis for Task-Oriented Reinforcement in Embodied Systems</span></a><br>
+        Anirudh Chari*, Suraj Reddy*, Aditya Tiwari, <strong>Richard Lian</strong>, Brian Zhou<br>
+        <em>ICLR Workshop on Reasoning and Planning for LLMs</em>, 2025<br>
+        <a href="https://a37research.github.io/mindstores/">project page</a> / <a href="https://arxiv.org/abs/2501.19318">arXiv</a> / <a href="https://github.com/orgs/a37research/repositories">code</a>
+        <p>An LLM planner for embodied agents that stores past experiences in a database and retrieves them to refine plans for new states and tasks, evaluated in Minecraft.</p>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="thumb"><img src="images/aco_tot.png" alt="Chain of Thought, Tree of Thoughts and pheromone-weighted Tree of Thoughts"></div>
+      <div>
+        <a href="https://arxiv.org/abs/2501.19278"><span class="papertitle">Pheromone-based Learning of Optimal Reasoning Paths</span></a><br>
+        Anirudh Chari, Aditya Tiwari, <strong>Richard Lian</strong>, Suraj Reddy, Brian Zhou<br>
+        <em>arXiv preprint</em>, 2025<br>
+        <a href="https://arxiv.org/abs/2501.19278">arXiv</a>
+        <p>ACO-ToT combines ant colony optimization with LLMs: fine-tuned LLM "ants" lay pheromone trails over a shared tree of reasoning steps, reinforcing the best reasoning paths over iterations.</p>
+      </div>
+    </div>
+
+    <h2>Projects</h2>
+
+    <div class="project">
+      <div class="thumb"><img src="images/picorv32_layout.png" alt="Routed layout and placement of the PicoRV32 subsystem"></div>
+      <div>
+        <span class="papertitle">Low Power-Latency-Area RISC-V Subsystem: PicoRV32 RTL-to-GDS</span><br>
+        <em>MIT 6.6010 Analysis and Design of Digital Integrated Circuits, Final Project</em>, 2026<br>
+        <strong style="color:#c00">6.6010 Class Design Award</strong><br>
+        paper (coming soon)
+        <p>Synthesis, clock gating, and place-and-route of a PicoRV32 core with SRAM in Intel 16. A single small SRAM, look-ahead memory accesses, and extra clock gating of idle registers cut the program to 1,529 cycles at 2.1 ns in an 84 &times; 189 &micro;m core drawing 1.3 mW.</p>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="thumb"><img src="images/fpgacoustics.png" alt="Acoustic heatmap overlaid on live camera video"></div>
+      <div>
+        <span class="papertitle">FPGAcoustics: A Real-Time Acoustic Camera</span><br>
+        <em>MIT 6.2050 Digital Systems Laboratory, Final Project</em>, 2026<br>
+        paper (coming soon)
+        <p>An FPGA acoustic camera that turns 16 PDM microphone streams into a delay-and-sum beamformed heatmap over 192 directions, overlaid on live 720p video over HDMI, for about $400 in hardware.</p>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="thumb swap">
+        <img src="images/amp_layout.png" alt="Layout of the differential amplifier">
+        <img class="alt" src="images/amp_schematic.png" alt="Schematic of the differential amplifier">
+      </div>
+      <div>
+        <span class="papertitle">Code-Locked Differential Amplifier in 65 nm CMOS</span><br>
+        <em>MIT 6.2080 Semiconductor Electronic Circuits, Final Project</em>, 2026<br>
+        paper (coming soon)
+        <p>Schematic, layout, and DRC/LVS-clean design of a 1.2 V differential amplifier with a PMOS current-mirror load that only connects when a NAND-gate code checker sees the right 4-bit code, through transmission-gate switches. 31.3 dB gain at 1 MHz on 292 &micro;W, with 36 nA of leakage when locked. Hover for the schematic.</p>
+      </div>
+    </div>
+
+    <h2>Recent Readings</h2>
+    <ul class="readings">
+      <li>
+        <a href="https://aeon.co/ideas/sooner-or-later-we-all-face-death-will-a-sense-of-meaning-help-us">Sooner or later we all face death. Will a sense of meaning help us?</a>
+        <span class="source">· Aeon</span>
+      </li>
+      <li>
+        <a href="https://muchnoise.substack.com/p/was-robot-learning-a-fake-problem">Was Robot Learning a Fake Problem?</a>
+        <span class="source">· Substack</span>
+      </li>
+    </ul>
+
+    <div class="footer">
+      Website template from <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a>.
+    </div>
+
+  </div>
+</body>
+</html>
