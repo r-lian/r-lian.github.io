@@ -30,7 +30,6 @@
     .photo img { width: 100%; border-radius: 50%; display: block; }
     h2 { font-size: 22px; font-weight: 400; margin: 32px 0 8px; }
     .project { display: flex; gap: 20px; padding: 16px 0; align-items: center; }
-    .project.highlight { background: #ffffd0; padding: 16px 12px; margin: 0 -12px; }
     .thumb { flex: 0 0 160px; }
     .thumb img, .thumb video { width: 160px; display: block; border-radius: 4px; }
     .thumb.swap { position: relative; }
@@ -60,14 +59,16 @@
           I am an undergraduate student studying Electrical Engineering and Physics at <a href="https://www.mit.edu/">MIT</a>.
           I'm currently doing robotics research in the <a href="https://rexlab.ri.cmu.edu/">Robotic Exploration Lab</a>,
           where I am advised by <a href="https://johnzhang3.github.io/">John Zhang</a> and
-          Prof. <a href="https://aeroastro.mit.edu/?p=24555">Zachary Manchester</a>.
+          Prof. <a href="https://aeroastro.mit.edu/?p=24555">Zac Manchester</a>.
           My current research focuses on deploying tiny visuomotor policies on resource-constrained robots to perform agile loco-manipulation tasks.
-          I'm currently exploring online sysID during sim2real policy rollouts and custom integrated circuits to improve tactile sensing and proprioception for manipulation.
+          I'm currently exploring custom integrated circuits to improve tactile sensing and proprioception for manipulation.
         </p>
         <p>
           Previously, I interned at <a href="https://www.spacex.com/">SpaceX</a> in Starbase, Texas, where I owned the design, build, and deployment of an autonomous laser welding robot for Starship,
-          researched terrain-aware low-altitude path planning at <a href="https://www.lockheedmartin.com/">Lockheed Martin</a>,
-          and built decentralized drone swarms with low-cost 2D LiDAR for disaster relief mapping.
+          researched vision-based path planning at <a href="https://www.lockheedmartin.com/">Lockheed Martin</a>,
+          and built decentralized drone swarms with low-cost 2D LiDAR for disaster relief mapping at
+          <a href="https://engineering.louisville.edu/research/centersinstitutes/larri/">LARRI</a>
+          under Prof. <a href="https://profiles.louisville.edu/adrian.lauf">Adrian Lauf</a>.
         </p>
         <p class="links">
           <a href="mailto:rlian@mit.edu">Email</a> &nbsp;/&nbsp;
@@ -88,13 +89,13 @@
       and learning about the priors in our brain that make us (humans) great at fine-grained manipulation.
     </p>
 
-    <div class="project highlight">
+    <div class="project">
       <div class="thumb">
         <video src="images/tinyvp.mp4" poster="images/tinyvp_poster.jpg" autoplay muted loop playsinline></video>
       </div>
       <div>
         <span class="papertitle">TinyVP-Net: Can We Train Visuomotor Policies for Resource-Constrained Microcontrollers?</span><br>
-        John Z. Zhang*, <strong>Richard Lian*</strong>, Khai Nguyen*, Brian Plancher, Ryan Hardesty-Lewis, Pulkit Agrawal, Zachary Manchester<br>
+        John Z. Zhang*, <strong>Richard Lian*</strong>, Khai Nguyen*, Ryan Hardesty-Lewis, Pulkit Agrawal, Brian Plancher, Zachary Manchester<br>
         <em>In submission</em>, 2026<br>
         project page (coming soon) / paper (coming soon) / code (coming soon)
         <p>Pixel-to-action policies that run entirely on a 168 MHz microcontroller with 192 KB of RAM, transferring zero-shot from simulation to a G1 humanoid, a Go2 quadruped and a Crazyflie.</p>
@@ -131,17 +132,6 @@
         <em>ICLR Workshop on Reasoning and Planning for LLMs</em>, 2025<br>
         <a href="https://a37research.github.io/mindstores/">project page</a> / <a href="https://arxiv.org/abs/2501.19318">arXiv</a> / <a href="https://github.com/orgs/a37research/repositories">code</a>
         <p>An LLM planner for embodied agents that stores past experiences in a database and retrieves them to refine plans for new states and tasks, evaluated in Minecraft.</p>
-      </div>
-    </div>
-
-    <div class="project">
-      <div class="thumb"><img src="images/aco_tot.png" alt="Chain of Thought, Tree of Thoughts and pheromone-weighted Tree of Thoughts"></div>
-      <div>
-        <a href="https://arxiv.org/abs/2501.19278"><span class="papertitle">Pheromone-based Learning of Optimal Reasoning Paths</span></a><br>
-        Anirudh Chari, Aditya Tiwari, <strong>Richard Lian</strong>, Suraj Reddy, Brian Zhou<br>
-        <em>arXiv preprint</em>, 2025<br>
-        <a href="https://arxiv.org/abs/2501.19278">arXiv</a>
-        <p>ACO-ToT combines ant colony optimization with LLMs: fine-tuned LLM "ants" lay pheromone trails over a shared tree of reasoning steps, reinforcing the best reasoning paths over iterations.</p>
       </div>
     </div>
 
@@ -185,11 +175,11 @@
     <ul class="readings">
       <li>
         <a href="https://aeon.co/ideas/sooner-or-later-we-all-face-death-will-a-sense-of-meaning-help-us">Sooner or later we all face death. Will a sense of meaning help us?</a>
-        <span class="source">· Aeon</span>
+        <span class="source">· Warren Ward</span>
       </li>
       <li>
         <a href="https://muchnoise.substack.com/p/was-robot-learning-a-fake-problem">Was Robot Learning a Fake Problem?</a>
-        <span class="source">· Substack</span>
+        <span class="source">· Max Simchowitz</span>
       </li>
     </ul>
 
