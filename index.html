@@ -20,31 +20,35 @@
     }
     a { color: #1772d0; text-decoration: none; }
     a:hover, a:focus { color: #f09228; }
-    .page { max-width: 800px; margin: 0 auto; padding: 24px 16px 40px; }
-    .intro { display: flex; gap: 24px; align-items: center; }
-    .intro-text { flex: 1 1 auto; }
-    .name { text-align: center; font-size: 32px; margin: 0 0 12px; font-weight: 400; }
-    .links { text-align: center; margin-top: 12px; }
-    .photo { flex: 0 0 34%; max-width: 240px; }
+    .page { max-width: 800px; margin: 0 auto; }
+    .intro { display: flex; align-items: center; }
+    .intro-text { flex: 1 1 63%; padding: 2.5%; }
+    .name { text-align: center; font-size: 32px; margin: 0; padding-top: 20px; font-weight: 400; }
+    .links { text-align: center; }
+    .photo { flex: 0 0 37%; padding: 2.5%; box-sizing: border-box; }
     .photo img { width: 100%; border-radius: 50%; display: block; }
-    h2 { font-size: 22px; font-weight: 400; margin: 32px 0 8px; }
-    .project { display: flex; gap: 20px; padding: 16px 0; align-items: center; }
-    .thumb { flex: 0 0 160px; }
-    .thumb img, .thumb video { width: 160px; display: block; border-radius: 4px; }
+    .section { padding: 20px; }
+    h2 { font-size: 22px; font-weight: 400; margin: 0; }
+    .project { display: flex; align-items: center; }
+    .thumb { flex: 0 0 25%; padding: 20px; box-sizing: border-box; }
+    .thumb img, .thumb video { width: 100%; display: block; }
     .thumb.swap { position: relative; }
-    .thumb.swap .alt { position: absolute; top: 0; left: 0; height: 100%; object-fit: contain; background: #000; opacity: 0; transition: opacity 0.2s; }
+    .thumb.swap .alt { position: absolute; top: 20px; left: 20px; width: calc(100% - 40px); height: calc(100% - 40px); object-fit: contain; background: #000; opacity: 0; transition: opacity 0.2s ease-in-out; }
     .thumb.swap:hover .alt { opacity: 1; }
+    .project > div:last-child { flex: 0 0 75%; padding: 20px 0; box-sizing: border-box; }
     .papertitle { font-weight: 700; font-size: 14px; }
-    .project p { margin: 6px 0 0; }
+    .project > div:last-child > p:last-child { margin-bottom: 0; }
     .readings { margin: 0; padding-left: 20px; }
     .readings li { margin: 4px 0; }
     .source { color: #666; }
-    .footer { text-align: right; font-size: 12px; margin-top: 32px; color: #666; }
+    .footer { text-align: right; font-size: small; padding: 0 20px; }
     @media (max-width: 600px) {
       .intro { flex-direction: column-reverse; }
-      .photo { max-width: 180px; }
-      .project { flex-direction: column; align-items: flex-start; }
-      .thumb img, .thumb video { width: 100%; max-width: 320px; }
+      .photo { flex-basis: auto; width: 60%; }
+      .project { flex-direction: column; align-items: stretch; }
+      .thumb { padding: 20px 20px 0; }
+      .thumb.swap .alt { width: calc(100% - 40px); height: calc(100% - 20px); }
+      .project > div:last-child { padding: 0 20px 20px; }
     }
   </style>
 </head>
@@ -82,11 +86,13 @@
       </div>
     </div>
 
+    <div class="section">
     <h2>Selected Research</h2>
     <p>
       I'm currently interested in hardware/sim co-design for contact-rich and dexterous manipulation, online sysID, long-context adaptation,
       and learning about the priors in our brain that make us (humans) great at fine-grained manipulation.
     </p>
+    </div>
 
     <div class="project">
       <div class="thumb">
@@ -134,7 +140,7 @@
       </div>
     </div>
 
-    <h2>Projects</h2>
+    <div class="section"><h2>Projects</h2></div>
 
     <div class="project">
       <div class="thumb"><img src="images/picorv32_layout.png" alt="Routed layout and placement of the PicoRV32 subsystem"></div>
@@ -170,6 +176,7 @@
       </div>
     </div>
 
+    <div class="section">
     <h2>Recent Readings</h2>
     <ul class="readings">
       <li>
@@ -181,6 +188,7 @@
         <span class="source">· Max Simchowitz</span>
       </li>
     </ul>
+    </div>
 
     <div class="footer">
       Website template from <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a>.
